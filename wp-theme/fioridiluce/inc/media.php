@@ -31,7 +31,7 @@ function fdl_soglia_immagini_grandi()
 {
     return 2048;
 }
-add_filter('big_image_size_threshold', fdl_soglia_immagini_grandi);
+add_filter('big_image_size_threshold', 'fdl_soglia_immagini_grandi');
 
 /**
  * Compressione WebP più leggera.
