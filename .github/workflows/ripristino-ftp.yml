@@ -1,0 +1,19 @@
+name: Ripristino FTP tema
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Carica media.php corretto via FTP e verifica il sito
+        env:
+          FTP_HOST: ftp.fioridiluce.org
+          FTP_USER: 16800458@aruba.it
+          FTP_PASSWORD: ${{ secrets.ARUBA_FTP_PASSWORD }}
+        run: python3 tools/deploy-ftp.py
