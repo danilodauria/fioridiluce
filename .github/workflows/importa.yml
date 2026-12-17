@@ -16,7 +16,7 @@ jobs:
 
       - name: Scarica archivio del progetto
         run: |
-          curl -L --fail --retry 4 --retry-delay 5 -o /tmp/fioridiluce-progetto-1.0.5.zip "https://tmpfiles.org/dl/whAoGboxaWqt/fioridiluce-progetto-1.0.5.zip"
+          curl -L --fail --retry 4 --retry-delay 5 -o /tmp/fioridiluce-progetto-1.0.5.zip "https://tmpfiles.org/dl/1797506928.8ee66633c441af0b/whAoGboxaWqt/fioridiluce-progetto-1.0.5.zip"
           ls -l /tmp/fioridiluce-progetto-1.0.5.zip
           unzip -q -o /tmp/fioridiluce-progetto-1.0.5.zip -d .
           rm -rf .github
