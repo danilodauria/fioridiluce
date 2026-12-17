@@ -4,6 +4,8 @@ Il restyling è confezionato come **tema WordPress** da installare sul WordPress
 già presente su Aruba: si continua a gestire tutto dal pannello (eventi,
 pagine, testi, prenotazioni) con la nuova veste grafica.
 
+- Repository GitHub: <https://github.com/danilodauria/fioridiluce>
+- Release 1.0.5 (tema e progetto completo): <https://github.com/danilodauria/fioridiluce/releases/tag/v1.0.5>
 - Pacchetto pronto: `dist/fioridiluce-theme-1.0.5.zip`
 - Guida passo passo: [INSTALLAZIONE-WORDPRESS.md](INSTALLAZIONE-WORDPRESS.md)
 - Manutenzione (backup, aggiornamenti, accessi, 2FA): [MANUTENZIONE-WORDPRESS.md](MANUTENZIONE-WORDPRESS.md)
