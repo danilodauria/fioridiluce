@@ -1,0 +1,22 @@
+{
+ "name": "Fiori di Luce ODV",
+ "short_name": "Fiori di Luce",
+ "description": "Associazione Fiori di Luce ODV — prevenzione, formazione e sostegno per il benessere integrale.",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#fbf8f5",
+ "theme_color": "#681050",
+ "lang": "it",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

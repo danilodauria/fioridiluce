@@ -1,0 +1,24 @@
+{
+  "name": "fioridiluce-restyling",
+  "version": "1.0.0",
+  "description": "Anteprima e implementazione del restyling del sito fioridiluce.org",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node server.mjs",
+    "serve": "node server.mjs",
+    "import:eventi": "node tools/import-eventi.mjs",
+    "check:html": "html-validate \"site/**/index.html\" site/index.html site/404.html",
+    "check:a11y": "node tools/a11y.mjs",
+    "shots": "node tools/shoot.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "html-validate": "^8.29.0",
+    "php-parser": "^3.2.5",
+    "playwright": "^1.49.1"
+  },
+  "private": true
+}

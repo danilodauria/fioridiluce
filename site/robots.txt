@@ -1,0 +1,7 @@
+# robots.txt — fioridiluce.org
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /wp-admin/
+
+Sitemap: https://www.fioridiluce.org/sitemap.xml

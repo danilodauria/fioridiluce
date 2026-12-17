@@ -1,0 +1,34 @@
+/*
+Theme Name: Fiori di Luce
+Theme URI: https://www.fioridiluce.org/
+Author: Danilo D’Auria
+Author URI: mailto:danilodauria.site@gmail.com
+Description: Tema su misura per l'Associazione Fiori di Luce ODV, ideato e realizzato da Danilo D’Auria e donato gratuitamente e senza scopo di lucro all'associazione: design accessibile e leggero, calendario eventi integrato con The Events Calendar, prenotazioni, contatore visite anonimo, musica d'ambiente con pulsante di controllo e pagine legali pronte.
+Version: 1.0.5
+Requires at least: 6.4
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: fioridiluce
+Tags: custom-menu, custom-logo, featured-images, translation-ready, accessibility-ready
+*/
+
+/* Gli stili del sito sono in assets/css/main.css (caricato da functions.php). */
+
+/*
+ * Fiori di Luce — tema WordPress per l'Associazione Fiori di Luce ODV.
+ * Ideazione e sviluppo: Danilo D'Auria <danilodauria.site@gmail.com>
+ * Copyright (C) 2026 Danilo D'Auria
+ *
+ * Questo tema è software libero: puoi redistribuirlo e/o modificarlo secondo
+ * i termini della GNU General Public License, versione 2 o successiva, come
+ * pubblicata dalla Free Software Foundation. Il testo completo è in LICENSE.txt.
+ *
+ * I contenuti del sito (testi, fotografie, marchi) restano di proprietà
+ * dell'Associazione Fiori di Luce ODV e non sono coperti da questa licenza.
+ *
+ * La musica di sottofondo (assets/audio/musica-zen.mp3) è stata sintetizzata
+ * appositamente per questo sito con tools/genera-musica.py: nessun campione di
+ * terzi, opera rilasciata nel pubblico dominio (CC0 1.0).
+ */

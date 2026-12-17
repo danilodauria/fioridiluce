@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ args: ['--no-sandbox', '--disable-dev-shm-usage'] });
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, reducedMotion: 'reduce' });
+const p = await ctx.newPage();
+await p.goto('http://127.0.0.1:8080/', { waitUntil: 'domcontentloaded' });
+await p.waitForTimeout(1000);
+const acc = p.locator('[data-accept]');
+if (await acc.isVisible().catch(() => false)) await acc.click({ force: true }).catch(() => {});
+await p.locator('.nav-toggle').click();
+await p.waitForTimeout(500);
+await p.screenshot({ path: 'artifacts/wp/mobile-menu.png' });
+const expanded = await p.locator('.nav-toggle').getAttribute('aria-expanded');
+console.log('expanded', expanded);
+await p.locator('.nav-toggle').click();
+await p.waitForTimeout(500);
+console.log('after close', await p.locator('.nav-toggle').getAttribute('aria-expanded'));
+await b.close();

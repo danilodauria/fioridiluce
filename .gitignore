@@ -1,0 +1,9 @@
+node_modules/
+_recon/
+data/visite.json
+data/prenotazioni.jsonl
+server.log
+.server.pid
+.htmlvalidate.json.bak
+
+data/newsletter.jsonl

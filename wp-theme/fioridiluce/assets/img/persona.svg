@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-label="Ritratto non disponibile">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7eef5"/>
+      <stop offset="1" stop-color="#ead9e6"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="900" fill="url(#g)"/>
+  <g fill="none" stroke="#681050" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".55">
+    <circle cx="380" cy="360" r="120"/>
+    <path d="M190 760c0-105 85-190 190-190s190 85 190 190"/>
+  </g>
+</svg>
