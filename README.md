@@ -84,6 +84,8 @@ per rimuoverla usare `PREVIEW=0 npm run build`.
 | `npm run check:html` | validazione HTML di tutte le pagine |
 | `npm run check:a11y` | test accessibilità WCAG 2.1 AA con axe (0 violazioni) |
 | `npm run shots` | screenshot desktop/mobile in `artifacts/` |
+| `npm run check:php` | controllo sintassi PHP (`php -l`) di tutti i file del tema |
+| `npm run zip:tema` | controllo PHP + creazione di `dist/fioridiluce-theme-VERSIONE.zip` (copia anche in `public/scarica/` e `site/scarica/`); se un file ha errori lo zip non viene creato. Serve PHP nel PATH oppure `PHP_BIN=/percorso/php` |
 
 ## Struttura
 
